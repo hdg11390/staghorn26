@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "laravel-boost": {
+      "command": "C:\\Users\\hdegr\\.config\\herd\\bin\\php85\\php.exe",
+      "args": [
+        "F:\\staghorn26\\staghorn26\\artisan",
+        "boost:mcp"
+      ]
+    },
+    "herd": {
+      "command": "C:\\Users\\hdegr\\.config\\herd\\bin\\php85\\php.exe",
+      "args": [
+        "C:/Users/hdegr/.config/herd/bin/herd-mcp.phar"
+      ],
+      "env": {
+        "SITE_PATH": "F:\\staghorn26\\staghorn26"
+      }
+    }
+  }
+}
