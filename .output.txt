@@ -1,0 +1,367 @@
+
+    Directory: F:\staghorn26\staghorn26\vendor\livewire\flux\stubs\resources\vi
+    ews\flux\icon
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+------        2026-01-21  12:09 PM           4757 academic-cap.blade.php
+------        2026-01-21  12:09 PM           3097 adjustments-horizontal.blade.
+                                                  php
+------        2026-01-21  12:09 PM           3111 adjustments-vertical.blade.ph
+                                                  p
+------        2026-01-21  12:09 PM           2816 archive-box-arrow-down.blade.
+                                                  php
+------        2026-01-21  12:09 PM           3005 archive-box-x-mark.blade.php
+------        2026-01-21  12:09 PM           2550 archive-box.blade.php
+------        2026-01-21  12:09 PM           2225 arrow-down-circle.blade.php
+------        2026-01-21  12:09 PM           2056 arrow-down-left.blade.php
+------        2026-01-21  12:09 PM           2930 arrow-down-on-square-stack.bl
+                                                  ade.php
+------        2026-01-21  12:09 PM           2368 arrow-down-on-square.blade.ph
+                                                  p
+------        2026-01-21  12:09 PM           1996 arrow-down-right.blade.php
+------        2026-01-21  12:09 PM           2602 arrow-down-tray.blade.php
+------        2026-01-21  12:09 PM           2084 arrow-down.blade.php
+------        2026-01-21  12:09 PM           2225 arrow-left-circle.blade.php
+------        2026-01-21  12:09 PM           2979 arrow-left-end-on-rectangle.b
+                                                  lade.php
+------        2026-01-21  12:09 PM           3018 arrow-left-start-on-rectangle
+                                                  .blade.php
+------        2026-01-21  12:09 PM           2083 arrow-left.blade.php
+------        2026-01-21  12:09 PM           2084 arrow-long-down.blade.php
+------        2026-01-21  12:09 PM           2082 arrow-long-left.blade.php
+------        2026-01-21  12:09 PM           2082 arrow-long-right.blade.php
+------        2026-01-21  12:09 PM           2068 arrow-long-up.blade.php
+------        2026-01-21  12:09 PM           4407 arrow-path-rounded-square.bla
+                                                  de.php
+------        2026-01-21  12:09 PM           2922 arrow-path.blade.php
+------        2026-01-21  12:09 PM           2227 arrow-right-circle.blade.php
+------        2026-01-21  12:09 PM           2978 arrow-right-end-on-rectangle.
+                                                  blade.php
+------        2026-01-21  12:09 PM           3009 arrow-right-start-on-rectangl
+                                                  e.blade.php
+------        2026-01-21  12:09 PM           2081 arrow-right.blade.php
+------        2026-01-21  12:09 PM           2788 arrow-top-right-on-square.bla
+                                                  de.php
+------        2026-01-21  12:09 PM           2633 arrow-trending-down.blade.php
+------        2026-01-21  12:09 PM           2635 arrow-trending-up.blade.php
+------        2026-01-21  12:09 PM           2211 arrow-turn-down-left.blade.ph
+                                                  p
+------        2026-01-21  12:09 PM           2207 arrow-turn-down-right.blade.p
+                                                  hp
+------        2026-01-21  12:09 PM           2216 arrow-turn-left-down.blade.ph
+                                                  p
+------        2026-01-21  12:09 PM           2223 arrow-turn-left-up.blade.php
+------        2026-01-21  12:09 PM           2212 arrow-turn-right-down.blade.p
+                                                  hp
+------        2026-01-21  12:09 PM           2221 arrow-turn-right-up.blade.php
+------        2026-01-21  12:09 PM           2212 arrow-turn-up-left.blade.php
+------        2026-01-21  12:09 PM           2211 arrow-turn-up-right.blade.php
+------        2026-01-21  12:09 PM           2225 arrow-up-circle.blade.php
+------        2026-01-21  12:09 PM           2039 arrow-up-left.blade.php
+------        2026-01-21  12:09 PM           2856 arrow-up-on-square-stack.blad
+                                                  e.php
+------        2026-01-21  12:09 PM           2352 arrow-up-on-square.blade.php
+------        2026-01-21  12:09 PM           2039 arrow-up-right.blade.php
+------        2026-01-21  12:09 PM           2586 arrow-up-tray.blade.php
+------        2026-01-21  12:09 PM           2065 arrow-up.blade.php
+------        2026-01-21  12:09 PM           2276 arrow-uturn-down.blade.php
+------        2026-01-21  12:09 PM           2268 arrow-uturn-left.blade.php
+------        2026-01-21  12:09 PM           2269 arrow-uturn-right.blade.php
+------        2026-01-21  12:09 PM           2271 arrow-uturn-up.blade.php
+------        2026-01-21  12:09 PM           3293 arrows-pointing-in.blade.php
+------        2026-01-21  12:09 PM           3379 arrows-pointing-out.blade.php
+------        2026-01-21  12:09 PM           2602 arrows-right-left.blade.php
+------        2026-01-21  12:09 PM           2589 arrows-up-down.blade.php
+------        2026-01-21  12:09 PM           2600 at-symbol.blade.php
+------        2026-01-21  12:09 PM           2831 backspace.blade.php
+------        2026-01-21  12:09 PM           2356 backward.blade.php
+------        2026-01-21  12:09 PM           3408 banknotes.blade.php
+------        2026-01-21  12:09 PM           2055 bars-2.blade.php
+------        2026-01-21  12:09 PM           2292 bars-3-bottom-left.blade.php
+------        2026-01-21  12:09 PM           2295 bars-3-bottom-right.blade.php
+------        2026-01-21  12:09 PM           2292 bars-3-center-left.blade.php
+------        2026-01-21  12:09 PM           2298 bars-3.blade.php
+------        2026-01-21  12:09 PM           2563 bars-4.blade.php
+------        2026-01-21  12:09 PM           2814 bars-arrow-down.blade.php
+------        2026-01-21  12:09 PM           2786 bars-arrow-up.blade.php
+------        2026-01-21  12:09 PM           2593 battery-0.blade.php
+------        2026-01-21  12:09 PM           2972 battery-100.blade.php
+------        2026-01-21  12:09 PM           2983 battery-50.blade.php
+------        2026-01-21  12:09 PM           3458 beaker.blade.php
+------        2026-01-21  12:09 PM           3443 bell-alert.blade.php
+------        2026-01-21  12:09 PM           3031 bell-slash.blade.php
+------        2026-01-21  12:09 PM           3067 bell-snooze.blade.php
+------        2026-01-21  12:09 PM           2557 bell.blade.php
+------        2026-01-21  12:09 PM           2416 bold.blade.php
+------        2026-01-21  12:09 PM           2664 bolt-slash.blade.php
+------        2026-01-21  12:09 PM           2104 bolt.blade.php
+------        2026-01-21  12:09 PM           2613 book-open.blade.php
+------        2026-01-21  12:09 PM           2337 bookmark-slash.blade.php
+------        2026-01-21  12:09 PM           2325 bookmark-square.blade.php
+------        2026-01-21  12:09 PM           2149 bookmark.blade.php
+------        2026-01-21  12:09 PM           3855 briefcase.blade.php
+------        2026-01-21  12:09 PM           6733 bug-ant.blade.php
+------        2026-01-21  12:09 PM           3008 building-library.blade.php
+------        2026-01-21  12:09 PM           4512 building-office-2.blade.php
+------        2026-01-21  12:09 PM           3420 building-office.blade.php
+------        2026-01-21  12:09 PM           3684 building-storefront.blade.php
+------        2026-01-21  12:09 PM           4781 cake.blade.php
+------        2026-01-21  12:09 PM           6521 calculator.blade.php
+------        2026-01-21  12:09 PM           4981 calendar-date-range.blade.php
+------        2026-01-21  12:09 PM           5071 calendar-days.blade.php
+------        2026-01-21  12:09 PM           2589 calendar.blade.php
+------        2026-01-21  12:09 PM           3138 camera.blade.php
+------        2026-01-21  12:09 PM           2705 chart-bar-square.blade.php
+------        2026-01-21  12:09 PM           2865 chart-bar.blade.php
+------        2026-01-21  12:09 PM           2359 chart-pie.blade.php
+------        2026-01-21  12:09 PM           3288 chat-bubble-bottom-center-tex
+                                                  t.blade.php
+------        2026-01-21  12:09 PM           2874 chat-bubble-bottom-center.bla
+                                                  de.php
+------        2026-01-21  12:09 PM           3356 chat-bubble-left-ellipsis.bla
+                                                  de.php
+------        2026-01-21  12:09 PM           3610 chat-bubble-left-right.blade.
+                                                  php
+------        2026-01-21  12:09 PM           2757 chat-bubble-left.blade.php
+------        2026-01-21  12:09 PM           3026 chat-bubble-oval-left-ellipsi
+                                                  s.blade.php
+------        2026-01-21  12:09 PM           2435 chat-bubble-oval-left.blade.p
+                                                  hp
+------        2026-01-21  12:09 PM           3514 check-badge.blade.php
+------        2026-01-21  12:09 PM           2171 check-circle.blade.php
+------        2026-01-21  12:09 PM           2018 check.blade.php
+------        2026-01-21  12:09 PM           2359 chevron-double-down.blade.php
+------        2026-01-21  12:09 PM           2366 chevron-double-left.blade.php
+------        2026-01-21  12:09 PM           2371 chevron-double-right.blade.ph
+                                                  p
+------        2026-01-21  12:09 PM           2427 chevron-double-up.blade.php
+------        2026-01-21  12:09 PM           1974 chevron-down.blade.php
+------        2026-01-21  12:09 PM           1971 chevron-left.blade.php
+------        2026-01-21  12:09 PM           1972 chevron-right.blade.php
+------        2026-01-21  12:09 PM           2369 chevron-up-down.blade.php
+------        2026-01-21  12:09 PM           1953 chevron-up.blade.php
+------        2026-01-21  12:09 PM           3436 circle-stack.blade.php
+------        2026-01-21  12:09 PM           3697 clipboard-document-check.blad
+                                                  e.php
+------        2026-01-21  12:09 PM           4201 clipboard-document-list.blade
+                                                  .php
+------        2026-01-21  12:09 PM           3607 clipboard-document.blade.php
+------        2026-01-21  12:09 PM           2703 clipboard.blade.php
+------        2026-01-21  12:09 PM           2031 clock.blade.php
+------        2026-01-21  12:09 PM           2488 cloud-arrow-down.blade.php
+------        2026-01-21  12:09 PM           2492 cloud-arrow-up.blade.php
+------        2026-01-21  12:09 PM           2030 cloud.blade.php
+------        2026-01-21  12:09 PM           2720 code-bracket-square.blade.php
+------        2026-01-21  12:09 PM           2730 code-bracket.blade.php
+------        2026-01-21  12:09 PM           5052 cog-6-tooth.blade.php
+------        2026-01-21  12:09 PM           5740 cog-8-tooth.blade.php
+------        2026-01-21  12:09 PM           6779 cog.blade.php
+------        2026-01-21  12:09 PM           2557 command-line.blade.php
+------        2026-01-21  12:09 PM           2892 computer-desktop.blade.php
+------        2026-01-21  12:09 PM           3634 cpu-chip.blade.php
+------        2026-01-21  12:09 PM           2525 credit-card.blade.php
+------        2026-01-21  12:09 PM           4897 cube-transparent.blade.php
+------        2026-01-21  12:09 PM           2132 cube.blade.php
+------        2026-01-21  12:09 PM           2928 currency-bangladeshi.blade.ph
+                                                  p
+------        2026-01-21  12:09 PM           3953 currency-dollar.blade.php
+------        2026-01-21  12:09 PM           3252 currency-euro.blade.php
+------        2026-01-21  12:09 PM           3194 currency-pound.blade.php
+------        2026-01-21  12:09 PM           2696 currency-rupee.blade.php
+------        2026-01-21  12:09 PM           2548 currency-yen.blade.php
+------        2026-01-21  12:09 PM           3713 cursor-arrow-rays.blade.php
+------        2026-01-21  12:09 PM           2972 cursor-arrow-ripple.blade.php
+------        2026-01-21  12:09 PM           2780 device-phone-mobile.blade.php
+------        2026-01-21  12:09 PM           2551 device-tablet.blade.php
+------        2026-01-21  12:09 PM           2248 divide.blade.php
+------        2026-01-21  12:09 PM           2926 document-arrow-down.blade.php
+------        2026-01-21  12:09 PM           2931 document-arrow-up.blade.php
+------        2026-01-21  12:09 PM           3072 document-chart-bar.blade.php
+------        2026-01-21  12:09 PM           2882 document-check.blade.php
+------        2026-01-21  12:09 PM           3601 document-currency-bangladeshi
+                                                  .blade.php
+------        2026-01-21  12:09 PM           5087 document-currency-dollar.blad
+                                                  e.php
+------        2026-01-21  12:09 PM           4234 document-currency-euro.blade.
+                                                  php
+------        2026-01-21  12:09 PM           3517 document-currency-pound.blade
+                                                  .php
+------        2026-01-21  12:09 PM           3497 document-currency-rupee.blade
+                                                  .php
+------        2026-01-21  12:09 PM           3228 document-currency-yen.blade.p
+                                                  hp
+------        2026-01-21  12:09 PM           3084 document-duplicate.blade.php
+------        2026-01-21  12:09 PM           3039 document-magnifying-glass.bla
+                                                  de.php
+------        2026-01-21  12:09 PM           2659 document-minus.blade.php
+------        2026-01-21  12:09 PM           2856 document-plus.blade.php
+------        2026-01-21  12:09 PM           2880 document-text.blade.php
+------        2026-01-21  12:09 PM           2350 document.blade.php
+------        2026-01-21  12:09 PM           2338 ellipsis-horizontal-circle.bl
+                                                  ade.php
+------        2026-01-21  12:09 PM           2017 ellipsis-horizontal.blade.php
+------        2026-01-21  12:09 PM           2015 ellipsis-vertical.blade.php
+------        2026-01-21  12:09 PM           2851 envelope-open.blade.php
+------        2026-01-21  12:09 PM           2376 envelope.blade.php
+------        2026-01-21  12:09 PM           1989 equals.blade.php
+------        2026-01-21  12:09 PM           2139 exclamation-circle.blade.php
+------        2026-01-21  12:09 PM           2430 exclamation-triangle.blade.ph
+                                                  p
+------        2026-01-21  12:09 PM           3436 eye-dropper.blade.php
+------        2026-01-21  12:09 PM           3346 eye-slash.blade.php
+------        2026-01-21  12:09 PM           2618 eye.blade.php
+------        2026-01-21  12:09 PM           3185 face-frown.blade.php
+------        2026-01-21  12:09 PM           3058 face-smile.blade.php
+------        2026-01-21  12:09 PM           6843 film.blade.php
+------        2026-01-21  12:09 PM           4447 finger-print.blade.php
+------        2026-01-21  12:09 PM           3046 fire.blade.php
+------        2026-01-21  12:09 PM           2551 flag.blade.php
+------        2026-01-21  12:09 PM           2694 folder-arrow-down.blade.php
+------        2026-01-21  12:09 PM           2423 folder-minus.blade.php
+------        2026-01-21  12:09 PM           2670 folder-open.blade.php
+------        2026-01-21  12:09 PM           2661 folder-plus.blade.php
+------        2026-01-21  12:09 PM           2556 folder.blade.php
+------        2026-01-21  12:09 PM           2391 forward.blade.php
+------        2026-01-21  12:09 PM           2665 funnel.blade.php
+------        2026-01-21  12:09 PM           3930 gif.blade.php
+------        2026-01-21  12:09 PM           4052 gift-top.blade.php
+------        2026-01-21  12:09 PM           2961 gift.blade.php
+------        2026-01-21  12:09 PM           5365 globe-alt.blade.php
+------        2026-01-21  12:09 PM           3669 globe-americas.blade.php
+------        2026-01-21  12:09 PM           4191 globe-asia-australia.blade.ph
+                                                  p
+------        2026-01-21  12:09 PM           4025 globe-europe-africa.blade.php
+------        2026-01-21  12:09 PM           2533 h1.blade.php
+------        2026-01-21  12:09 PM           3508 h2.blade.php
+------        2026-01-21  12:09 PM           3722 h3.blade.php
+------        2026-01-21  12:09 PM           2859 hand-raised.blade.php
+------        2026-01-21  12:09 PM           3831 hand-thumb-down.blade.php
+------        2026-01-21  12:09 PM           3866 hand-thumb-up.blade.php
+------        2026-01-21  12:09 PM           2796 hashtag.blade.php
+------        2026-01-21  12:09 PM           2605 heart.blade.php
+------        2026-01-21  12:09 PM           2965 home-modern.blade.php
+------        2026-01-21  12:09 PM           2508 home.blade.php
+------        2026-01-21  12:09 PM           3243 identification.blade.php
+------        2026-01-21  12:09 PM           3730 inbox-arrow-down.blade.php
+------        2026-01-21  12:09 PM           4156 inbox-stack.blade.php
+------        2026-01-21  12:09 PM           3134 inbox.blade.php
+------        2026-01-21  12:09 PM            244 index.blade.php
+------        2026-01-21  12:09 PM           2444 information-circle.blade.php
+------        2026-01-21  12:09 PM           2116 italic.blade.php
+------        2026-01-21  12:09 PM           2602 key.blade.php
+------        2026-01-21  12:09 PM           3906 language.blade.php
+------        2026-01-21  12:09 PM           4834 lifebuoy.blade.php
+------        2026-01-21  12:09 PM           3025 light-bulb.blade.php
+------        2026-01-21  12:09 PM           3591 link-slash.blade.php
+------        2026-01-21  12:09 PM           2947 link.blade.php
+------        2026-01-21  12:09 PM           2957 list-bullet.blade.php
+------        2026-01-21  12:09 PM           2446 loading.blade.php
+------        2026-01-21  12:09 PM           2239 lock-closed.blade.php
+------        2026-01-21  12:09 PM           2211 lock-open.blade.php
+------        2026-01-21  12:09 PM           2395 magnifying-glass-circle.blade
+                                                  .php
+------        2026-01-21  12:09 PM           2316 magnifying-glass-minus.blade.
+                                                  php
+------        2026-01-21  12:09 PM           2523 magnifying-glass-plus.blade.p
+                                                  hp
+------        2026-01-21  12:09 PM           2069 magnifying-glass.blade.php
+------        2026-01-21  12:09 PM           2772 map-pin.blade.php
+------        2026-01-21  12:09 PM           3069 map.blade.php
+------        2026-01-21  12:09 PM           3576 megaphone.blade.php
+------        2026-01-21  12:09 PM           2379 microphone.blade.php
+------        2026-01-21  12:09 PM           1963 minus-circle.blade.php
+------        2026-01-21  12:09 PM           1741 minus.blade.php
+------        2026-01-21  12:09 PM           2185 moon.blade.php
+------        2026-01-21  12:09 PM           2747 musical-note.blade.php
+------        2026-01-21  12:09 PM           2999 newspaper.blade.php
+------        2026-01-21  12:09 PM           2221 no-symbol.blade.php
+------        2026-01-21  12:09 PM           3979 numbered-list.blade.php
+------        2026-01-21  12:09 PM           2843 paint-brush.blade.php
+------        2026-01-21  12:09 PM           2219 paper-airplane.blade.php
+------        2026-01-21  12:09 PM           2718 paper-clip.blade.php
+------        2026-01-21  12:09 PM           2369 pause-circle.blade.php
+------        2026-01-21  12:09 PM           2120 pause.blade.php
+------        2026-01-21  12:09 PM           2968 pencil-square.blade.php
+------        2026-01-21  12:09 PM           2202 pencil.blade.php
+------        2026-01-21  12:09 PM           3564 percent-badge.blade.php
+------        2026-01-21  12:09 PM           3336 phone-arrow-down-left.blade.p
+                                                  hp
+------        2026-01-21  12:09 PM           3335 phone-arrow-up-right.blade.ph
+                                                  p
+------        2026-01-21  12:09 PM           3505 phone-x-mark.blade.php
+------        2026-01-21  12:09 PM           2904 phone.blade.php
+------        2026-01-21  12:09 PM           2862 photo.blade.php
+------        2026-01-21  12:09 PM           2306 play-circle.blade.php
+------        2026-01-21  12:09 PM           2529 play-pause.blade.php
+------        2026-01-21  12:09 PM           1961 play.blade.php
+------        2026-01-21  12:09 PM           2151 plus-circle.blade.php
+------        2026-01-21  12:09 PM           1902 plus.blade.php
+------        2026-01-21  12:09 PM           2244 power.blade.php
+------        2026-01-21  12:09 PM           3090 presentation-chart-bar.blade.
+                                                  php
+------        2026-01-21  12:09 PM           3173 presentation-chart-line.blade
+                                                  .php
+------        2026-01-21  12:09 PM           3799 printer.blade.php
+------        2026-01-21  12:09 PM           5820 puzzle-piece.blade.php
+------        2026-01-21  12:09 PM           6241 qr-code.blade.php
+------        2026-01-21  12:09 PM           2629 question-mark-circle.blade.ph
+                                                  p
+------        2026-01-21  12:09 PM           2278 queue-list.blade.php
+------        2026-01-21  12:09 PM           7342 radio.blade.php
+------        2026-01-21  12:09 PM           3024 receipt-percent.blade.php
+------        2026-01-21  12:09 PM           3050 receipt-refund.blade.php
+------        2026-01-21  12:09 PM           2929 rectangle-group.blade.php
+------        2026-01-21  12:09 PM           2735 rectangle-stack.blade.php
+------        2026-01-21  12:09 PM           3491 rocket-launch.blade.php
+------        2026-01-21  12:09 PM           2647 rss.blade.php
+------        2026-01-21  12:09 PM           4214 scale.blade.php
+------        2026-01-21  12:09 PM           4052 scissors.blade.php
+------        2026-01-21  12:09 PM           3521 server-stack.blade.php
+------        2026-01-21  12:09 PM           2868 server.blade.php
+------        2026-01-21  12:09 PM           2241 share.blade.php
+------        2026-01-21  12:09 PM           2923 shield-check.blade.php
+------        2026-01-21  12:09 PM           2948 shield-exclamation.blade.php
+------        2026-01-21  12:09 PM           2765 shopping-bag.blade.php
+------        2026-01-21  12:09 PM           2926 shopping-cart.blade.php
+------        2026-01-21  12:09 PM           3841 signal-slash.blade.php
+------        2026-01-21  12:09 PM           3633 signal.blade.php
+------        2026-01-21  12:09 PM           1894 slash.blade.php
+------        2026-01-21  12:09 PM           4609 sparkles.blade.php
+------        2026-01-21  12:09 PM           2944 speaker-wave.blade.php
+------        2026-01-21  12:09 PM           2834 speaker-x-mark.blade.php
+------        2026-01-21  12:09 PM           2338 square-2-stack.blade.php
+------        2026-01-21  12:09 PM           3080 square-3-stack-3d.blade.php
+------        2026-01-21  12:09 PM           3226 squares-2x2.blade.php
+------        2026-01-21  12:09 PM           3143 squares-plus.blade.php
+------        2026-01-21  12:09 PM           2758 star.blade.php
+------        2026-01-21  12:09 PM           2299 stop-circle.blade.php
+------        2026-01-21  12:09 PM           1845 stop.blade.php
+------        2026-01-21  12:09 PM           4003 strikethrough.blade.php
+------        2026-01-21  12:09 PM           3627 sun.blade.php
+------        2026-01-21  12:09 PM           2952 swatch.blade.php
+------        2026-01-21  12:09 PM           4936 table-cells.blade.php
+------        2026-01-21  12:09 PM           2482 tag.blade.php
+------        2026-01-21  12:09 PM           3376 ticket.blade.php
+------        2026-01-21  12:09 PM           3537 trash.blade.php
+------        2026-01-21  12:09 PM           4363 trophy.blade.php
+------        2026-01-21  12:09 PM           3200 truck.blade.php
+------        2026-01-21  12:09 PM           2509 tv.blade.php
+------        2026-01-21  12:09 PM           2227 underline.blade.php
+------        2026-01-21  12:09 PM           2492 user-circle.blade.php
+------        2026-01-21  12:09 PM           3600 user-group.blade.php
+------        2026-01-21  12:09 PM           2359 user-minus.blade.php
+------        2026-01-21  12:09 PM           2551 user-plus.blade.php
+------        2026-01-21  12:09 PM           2136 user.blade.php
+------        2026-01-21  12:09 PM           2955 users.blade.php
+------        2026-01-21  12:09 PM           4146 variable.blade.php
+------        2026-01-21  12:09 PM           2626 video-camera-slash.blade.php
+------        2026-01-21  12:09 PM           2247 video-camera.blade.php
+------        2026-01-21  12:09 PM           2143 view-columns.blade.php
+------        2026-01-21  12:09 PM           2984 viewfinder-circle.blade.php
+------        2026-01-21  12:09 PM           2912 wallet.blade.php
+------        2026-01-21  12:09 PM           3629 wifi.blade.php
+------        2026-01-21  12:09 PM           3025 window.blade.php
+------        2026-01-21  12:09 PM           4548 wrench-screwdriver.blade.php
+------        2026-01-21  12:09 PM           3108 wrench.blade.php
+------        2026-01-21  12:09 PM           2357 x-circle.blade.php
+------        2026-01-21  12:09 PM           2053 x-mark.blade.php

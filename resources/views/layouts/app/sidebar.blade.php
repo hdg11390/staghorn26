@@ -12,8 +12,17 @@
 
             <flux:sidebar.nav>
                 <flux:sidebar.group :heading="__('Platform')" class="grid">
-                    <flux:sidebar.item icon="home" :href="route('dashboard')" :current="request()->routeIs('dashboard')" wire:navigate>
+                    <flux:sidebar.item icon="home" :href="route('dashboard')" :current="request()->routeIs
+                    ('dashboard')" wire:navigate>
                         {{ __('Dashboard') }}
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="home" :href="route('img.index')" :current="request()->routeIs
+                    ('img.index')" wire:navigate>
+                        {{ __('Images') }}
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="folder-git-2" :href="route('depos.index')" :current="request()->routeIs
+                    ('depos.index')" wire:navigate>
+                        {{ __('Deposits') }}
                     </flux:sidebar.item>
                 </flux:sidebar.group>
             </flux:sidebar.nav>
