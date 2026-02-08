@@ -33,7 +33,8 @@
     <x-footer />
 </div>
 @livewireScripts
-@stack('scripts')
 
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<script src="{{ asset('js/swiper.js') }}"></script>
 </body>
 </html>

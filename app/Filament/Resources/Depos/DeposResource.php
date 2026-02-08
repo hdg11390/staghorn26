@@ -22,6 +22,8 @@ class DeposResource extends Resource
 {
     protected static ?string $model = Depos::class;
 
+    protected static ?string $modelLabel = 'Deposit';
+
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     public static function form(Schema $schema): Schema

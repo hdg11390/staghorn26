@@ -22,6 +22,8 @@ class ImgResource extends Resource
 {
     protected static ?string $model = Img::class;
 
+    protected static ?string $modelLabel = 'Image';
+
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     public static function form(Schema $schema): Schema

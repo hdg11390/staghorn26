@@ -31,4 +31,7 @@ Route::middleware('auth')->group(function () {
     Route::livewire('/depos', 'pages::depos.index')->name('depos.index');
     Route::livewire('/depos/create', 'pages::depos.create')->name('depos.create');
     Route::livewire('/depos/{depos}/edit', 'pages::depos.edit')->name('depos.edit');
+    Route::livewire('dogs', 'pages::dogs.index')->name('dogs.index');
+    Route::livewire('dogs/create', 'pages::dogs.create')->name('dogs.create');
+    Route::livewire('dogs/{dog}/edit', 'pages::dogs.edit')->name('dogs.edit');
 });

@@ -6,6 +6,7 @@ use Filament\Http\Middleware\Authenticate;
 use Filament\Http\Middleware\AuthenticateSession;
 use Filament\Http\Middleware\DisableBladeIconComponents;
 use Filament\Http\Middleware\DispatchServingFilamentEvent;
+use Filament\Navigation\NavigationGroup;
 use Filament\Pages\Dashboard;
 use Filament\Panel;
 use Filament\PanelProvider;
@@ -23,7 +24,6 @@ class AdminPanelProvider extends PanelProvider
 {
     public function panel(Panel $panel): Panel
     {
-
         return $panel
             ->default()
             ->id('admin')
@@ -83,6 +83,15 @@ class AdminPanelProvider extends PanelProvider
                 Authenticate::class,
             ])
             ->resourceCreatePageRedirect('index')
-            ->resourceEditPageRedirect('index');
+            ->resourceEditPageRedirect('index')
+            ->navigationGroups([
+                NavigationGroup::make()
+                    ->label('Puppy')
+                    ->icon('heroicon-o-document-text'),
+
+                NavigationGroup::make()
+                    ->label('Vaccines')
+                    ->icon('heroicon-o-users'),
+            ]);
     }
 }

@@ -59,9 +59,9 @@ class extends Component {
             </div>
         </div>
 
-        @push('scripts')
-            <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
-            <script src="{{ asset('js/swiper.js') }}"></script>
-    @endpush
+
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<script src="{{ asset('js/swiper.js') }}"></script>
+
 
 </section>
