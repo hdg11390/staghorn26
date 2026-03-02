@@ -198,7 +198,7 @@ new class extends Component
                             <option value="A">Active</option>
                             <option value="P">Puppy</option>
                             <option value="G">Greeter</option>
-                            <option value="R">Retires</option>
+                            <option value="R">Retired</option>
                             <option value="RB">Rainbow</option>
                         </x-frm.select>
 

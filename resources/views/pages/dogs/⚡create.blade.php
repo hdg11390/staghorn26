@@ -197,7 +197,7 @@ new class extends Component {
 
                 <div class="flex justify-end pt-4">
                     <x-frm.button wire:click="save">
-                        Save Deposit
+                        Save Dog
                     </x-frm.button>
                 </div>
             </div>

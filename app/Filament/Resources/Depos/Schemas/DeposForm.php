@@ -51,7 +51,7 @@ class DeposForm
                     ->required()
                     ->options([
                         'active' => 'Active',
-                        'inactive' => 'Inactive',
+                        'complete' => 'Complete',
                         'returned' => 'Returned',
                     ]),
 

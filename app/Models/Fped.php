@@ -39,11 +39,11 @@ class Fped extends Model
         return $this->hasMany(Dog::class, 'fped_id');
     }
 
-    public static function search($search)
+    public function scopeSearch($query, $value)
     {
-        return empty($search) ? static::query()
-            : static::query()->where('id', 'like', '%'.$search.'%')
-                ->orWhere('callName', 'like', '%'.$search.'%')
-                ->orWhere('regName', 'like', '%'.$search.'%');
+        return empty($value) ? $query
+            : $query->where('id', 'like', '%'.$value.'%')
+                ->orWhere('callName', 'like', '%'.$value.'%')
+                ->orWhere('regName', 'like', '%'.$value.'%');
     }
 }

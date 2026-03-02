@@ -26,6 +26,12 @@ class Booksread extends Model
         'goodreads',
     ];
 
+    protected $casts = [
+        'publish' => 'date',
+        'start_date' => 'date',
+        'finish_date' => 'date',
+    ];
+
     public static function search($search)
     {
         return empty($search) ? static::query()

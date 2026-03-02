@@ -4,7 +4,7 @@ use App\Models\Depos;
 use Livewire\Attributes\Validate;
 use Livewire\Component;
 
-new class extends Component {
+new #[Title('Deposits')] class extends Component {
     #[Validate('required|min:3|max:255')]
     public string $name = '';
 
@@ -18,7 +18,7 @@ new class extends Component {
     public array $colour = [];
 
     #[Validate('nullable')]
-    public $sex = '';
+    public string $sex = '';
 
     #[Validate('required|in:A,C,R')]
     public string $status = 'A';
@@ -35,7 +35,7 @@ new class extends Component {
             'date' => $this->date,
             'amount' => $this->amount,
             'colours' => $this->colour,
-            'sex' => $this->sex,
+            'sex' => $this->sex ?: null,
             'status' => $this->status,
             'comments' => $this->comments,
         ]);
@@ -95,9 +95,9 @@ new class extends Component {
                 <div class="w-1/3">
                     <x-frm.label name="Status"/>
                     <x-frm.select name="status">
-                        <option value="A">Active</option>
-                        <option value="C">Complete</option>
-                        <option value="R">Returned</option>
+                        <option value="active">Active</option>
+                        <option value="complete">Complete</option>
+                        <option value="returned">Returned</option>
                     </x-frm.select>
 
                 </div>

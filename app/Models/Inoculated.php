@@ -18,9 +18,12 @@ class Inoculated extends Model
         'dateDue',
     ];
 
-    public function vaccine(): BelongsTo
+    protected function casts(): array
     {
-        return $this->belongsTo(Vaccine::class);
+        return [
+            'dateGiven' => 'date',
+            'dateDue' => 'date',
+        ];
     }
 
     public function setdateDueAttribute()
@@ -40,5 +43,8 @@ class Inoculated extends Model
 
     }
 
-    //
+    public function vaccine(): BelongsTo
+    {
+        return $this->belongsTo(Vaccine::class);
+    }
 }

@@ -18,18 +18,42 @@
                         {{ __('Dashboard') }}
 
                     </flux:sidebar.item>
-                    <flux:sidebar.item icon="home" :href="route('img.index')" :current="request()->routeIs
-                    ('img.index')" wire:navigate>
-                        {{ __('Images') }}
-                    </flux:sidebar.item>
-                    <flux:sidebar.item icon="folder-git-2" :href="route('depos.index')" :current="request()->routeIs
-                    ('depos.index')" wire:navigate>
-                        {{ __('Deposits') }}
-                    </flux:sidebar.item>
-                    <flux:sidebar.item icon="folder-git-2" :href="route('dogs.index')" :current="request()->routeIs
+                    <flux:sidebar.item icon="dog" :href="route('dogs.index')" :current="request()->routeIs
                     ('dogs.index')" wire:navigate>
                         {{ __('Dogs') }}
                     </flux:sidebar.item>
+                    <flux:sidebar.item icon="mars" :href="route('mped.index')" :current="request()->routeIs
+                    ('mped.index')" wire:navigate>
+                        {{ __('Males') }}
+                    </flux:sidebar.item>
+
+                    <flux:sidebar.item icon="venus" :href="route('fped.index')" :current="request()->routeIs
+                    ('fped.index')" wire:navigate>
+                        {{ __('Females') }}
+                    </flux:sidebar.item>
+
+                    <flux:sidebar.item icon="image" :href="route('img.index')" :current="request()->routeIs
+                    ('img.index')" wire:navigate>
+                        {{ __('Images') }}
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="banknote-arrow-up" :href="route('depos.index')" :current="request()
+                    ->routeIs
+                    ('depos.index')" wire:navigate>
+                        {{ __('Deposits') }}
+                    </flux:sidebar.item>
+
+                    <flux:sidebar.item icon="book-open-text" :href="route('books.index')" :current="request()
+                    ->routeIs
+                    ('books.index')" wire:navigate>
+                        {{ __('Books Read') }}
+                    </flux:sidebar.item>
+
+                    <flux:sidebar.item icon="syringe" :href="route('vaccines.index')" :current="request()
+                    ->routeIs
+                    ('vaccines.index')" wire:navigate>
+                        {{ __('Vaccines') }}
+                    </flux:sidebar.item>
+
                 </flux:sidebar.group>
             </flux:sidebar.nav>
 

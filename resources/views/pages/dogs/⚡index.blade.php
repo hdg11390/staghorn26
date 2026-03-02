@@ -23,7 +23,8 @@ new class extends Component
     public function with(): array
     {
         return [
-            'dogs' => Dog::search($this->search)
+            'dogs' => Dog::query()
+                ->search($this->search)
                 ->with(['mped', 'fped'])
                 ->orderBy('callName')
                 ->paginate(15),
@@ -35,8 +36,8 @@ new class extends Component
 <div class="max-w-7xl mx-auto">
     <div class="flex justify-between px-10 py-6">
         <div class="mb-6">
-            <h1 class="text-2xl font-bold text-gray-900">Dogs</h1>
-            <p class="mt-1 text-sm text-gray-600">Manage your dogs information</p>
+            <h1 class="text-2xl font-bold text-staghorn-800">Dogs</h1>
+            <p class="mt-1 text-sm text-staghorn-700">Manage your dogs information</p>
         </div>
 
 
@@ -138,7 +139,7 @@ new class extends Component
     <div class="w-7xl mx-auto mt-4 px-4 py-1 text-xs font-semibold tracking-wide text-gray-500 uppercase border-t
                         bg-staghorn-50 shadow-xs rounded-lg border
     border-b-staghorn-700 sm:grid-cols-9 ">
-        {{ $dogs->links('partials.pagination') }}
+        {{ $dogs->links('partials.paginate') }}
     </div>
 
 </div>

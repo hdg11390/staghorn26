@@ -5,8 +5,8 @@
             <li class="hover:text-staghorn-700 hover:font-bold"><a href="girls">Our Girls</a></li>
 
             <li class="hover:text-staghorn-700 hover:font-bold"><a href="retired"> Retired</a></li>
-            <li class="hover:text-staghorn-700 hover:font-bold"><a href="rb_boys">Rainbow Bridge Boys</a></li>
-            <li class="hover:text-staghorn-700 hover:font-bold"><a href="rb_girls">Rainbow Bridge Girls</a></li>
+            <li class="hover:text-staghorn-700 hover:font-bold"><a href="rb-boys">Rainbow Bridge Boys</a></li>
+            <li class="hover:text-staghorn-700 hover:font-bold"><a href="rb-girls">Rainbow Bridge Girls</a></li>
         </ul>
     </div>
 

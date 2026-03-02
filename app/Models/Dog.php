@@ -45,7 +45,7 @@ class Dog extends Model
 
         static::updating(function (Dog $dog) {
             // Optional: Update slug when callName changes
-            if ($dog->isDirty('callName') && !$dog->isDirty('slug')) {
+            if ($dog->isDirty('callName') && ! $dog->isDirty('slug')) {
                 $dog->slug = Str::slug($dog->callName);
             }
         });
@@ -61,11 +61,11 @@ class Dog extends Model
         return $this->belongsTo(Fped::class);
     }
 
-    public static function search($search)
+    public function scopeSearch($query, $value)
     {
-        return empty($search) ? static::query()
-            : static::query()->where('id', 'like', '%'.$search.'%')
-                ->orWhere('callName', 'like', '%'.$search.'%')
-                ->orWhere('regName', 'like', '%'.$search.'%');
+        return empty($value) ? $query
+            : $query->where('id', 'like', '%'.$value.'%')
+                ->orWhere('callName', 'like', '%'.$value.'%')
+                ->orWhere('regName', 'like', '%'.$value.'%');
     }
 }

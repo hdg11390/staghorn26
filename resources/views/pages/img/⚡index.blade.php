@@ -129,8 +129,8 @@ new class extends Component {
     <div class="w-7xl mx-auto mt-4 px-4 py-1 text-xs font-semibold tracking-wide text-gray-500 uppercase border-t
                         bg-staghorn-50 shadow-xs rounded-lg border
     border-b-staghorn-700 sm:grid-cols-9 ">
-        {{ $imgs->links('partials.pagination') }}
+        {{ $imgs->links('partials.paginate') }}
     </div>
 
-    <x-icon.magnifying-glass class="w-6 h-6 text-staghorn-600"/>
+
 </div>
